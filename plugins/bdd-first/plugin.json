@@ -1,6 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "bdd-first",
-  "version": "0.1.0",
-  "description": "Review Gherkin scenarios before implementation and verify the agreed behaviour with baseline and regression runs."
+  "version": "0.2.0",
+  "description": "Review Gherkin scenarios before implementation and verify the agreed behaviour with baseline and regression runs.",
+  "repository": "https://github.com/chloelaucodes/bdd-first"
 }

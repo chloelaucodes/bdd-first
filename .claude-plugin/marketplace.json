@@ -1,0 +1,13 @@
+{
+  "name": "chloe-local-plugins",
+  "description": "Coding workflows maintained by Chloe Lau.",
+  "owner": {
+    "name": "Chloe Lau"
+  },
+  "plugins": [
+    {
+      "name": "bdd-first",
+      "source": "./plugins/bdd-first"
+    }
+  ]
+}

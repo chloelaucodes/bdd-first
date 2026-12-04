@@ -1,0 +1,9 @@
+{
+  "name": "bdd-first",
+  "version": "0.2.0",
+  "description": "Review Gherkin scenarios before implementation and verify the agreed behaviour with baseline and regression runs.",
+  "author": {
+    "name": "Chloe Lau"
+  },
+  "repository": "https://github.com/chloelaucodes/bdd-first"
+}
