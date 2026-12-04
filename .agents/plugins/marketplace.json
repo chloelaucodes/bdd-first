@@ -1,0 +1,20 @@
+{
+  "name": "chloe-local-plugins",
+  "interface": {
+    "displayName": "Chloe’s Local Plugins"
+  },
+  "plugins": [
+    {
+      "name": "bdd-first",
+      "source": {
+        "source": "local",
+        "path": "./plugins/bdd-first"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}
